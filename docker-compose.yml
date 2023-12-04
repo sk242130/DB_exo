@@ -1,0 +1,14 @@
+version: "3.9"
+services:
+  db:
+    image: "postgres"
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: example
+      POSTGRES_USER: soha
+      POSTGRES_DB: mydb
+    container_name: mydb
+    ports: 
+      - "5432:5432"
+    volumes:
+      - ./db-data/:/var/lib/postgresql/data/

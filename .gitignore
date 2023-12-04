@@ -1,0 +1,5 @@
+.ipynb_checkpoints
+db-data
+venv
+.vscode
+.DS_Store
